@@ -1,8 +1,10 @@
-// This file is processed by the scaffolder (Nunjucks). The placeholder below becomes the repo name.
+// This file is processed by the scaffolder (Nunjucks).
+// The placeholder below becomes the repo name at scaffolding time.
 const repoName = "{{ values.name }}";
 const basePath = `/${repoName}`;
 
-module.exports = {
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   // produce a static export into ./out
   output: 'export',
 
@@ -18,3 +20,5 @@ module.exports = {
   // ensures URLs end with /index.html for Pages compatibility
   trailingSlash: true,
 };
+
+module.exports = nextConfig;
